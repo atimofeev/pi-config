@@ -44,3 +44,6 @@ pi-agent/litellm-mcp-pauses/
 
 # Generated/runtime LiteLLM model discovery data
 pi-agent/litellm-models-dev.json
+
+# Generated runtime crash reports (local paths, session identifiers)
+pi-agent/crashes.json

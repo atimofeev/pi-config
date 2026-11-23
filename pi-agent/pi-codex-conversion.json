@@ -1,14 +1,13 @@
 {
   "mode": "normal",
   "scope": {
-    "allProviders": false,
+    "allProviders": "off",
     "additionalProviders": []
   },
   "tools": {
     "customRustBinariesDir": "/home/atimofeev/.pi/codex-helpers/bin",
     "webRun": true,
-    "imageGeneration": true,
-    "applyPatchOnly": false
+    "imageGeneration": true
   },
   "ui": {
     "statusLine": false,
@@ -20,7 +19,7 @@
     "backgroundShellCloseShortcut": "alt+r"
   },
   "compaction": {
-    "responsesCompaction": false
+    "method": "pi"
   },
   "openai": {
     "fast": false,
@@ -29,5 +28,6 @@
     "webSearchModel": "gpt-5.4-mini",
     "compactionModel": "gpt-5.4-mini",
     "compactionReasoning": "current"
-  }
+  },
+  "settingsVersion": 1
 }

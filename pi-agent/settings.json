@@ -8,7 +8,7 @@
     "litellm/medium",
     "litellm/low",
     "litellm/free",
-    "amazon-bedrock/global.anthropic.claude-fable-5-1",
+    "amazon-bedrock/global.anthropic.claude-fable-5-2",
     "amazon-bedrock/global.anthropic.claude-opus-5-5",
     "amazon-bedrock/global.anthropic.claude-sonnet-5-5",
     "amazon-bedrock/global.anthropic.claude-haiku-5-5"

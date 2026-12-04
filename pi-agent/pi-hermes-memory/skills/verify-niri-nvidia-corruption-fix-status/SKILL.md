@@ -1,9 +1,9 @@
 ---
 name: "verify-niri-nvidia-corruption-fix-status"
 description: "Research whether Niri/NVIDIA scanout corruption was actually fixed, whether wait-for-frame-completion-before-queueing is still needed, and whether a Smithay buffer-lifetime workaround is in the installed stack."
-version: 1
+version: 2
 created: "2026-10-26"
-updated: "2026-10-26"
+updated: "2026-12-03"
 ---
 ## When to Use
 Use when deciding whether a Niri NVIDIA corruption workaround can be removed based on upstream issue closure, driver updates, or Smithay changes. Research only; do not toggle displays or remove protections without approval.
@@ -21,7 +21,10 @@ Use when deciding whether a Niri NVIDIA corruption workaround can be removed bas
 - Generic Blackwell display-scaling corruption or game-specific fixes are not evidence of retired-scanout-buffer synchronization fixes.
 - An open unmerged Smithay PR may add an opt-in API that Niri must call; a dependency update alone does not enable it.
 - Temporarily disabling MST outputs can trigger dock/power automation and invalidate simple A/B assumptions. Capture actual modes throughout and never promise recovery from output-on alone.
-
+- Distinguish new-frame render completion (IN_FENCE_FD), old-buffer retirement after flip completion, and delayed display interrupts. A synchronous wait can mask several races without identifying which contract is broken.
+- Smithay #2151 and NVIDIA #801 concern retired-buffer/high-refresh corruption. The proposed 2Heads1OR driver fix concerns two hardware heads driving ONE logical display, not two independent MST monitors; do not assume it applies to hybrid 1080p60 outputs.
+- Read the running executable's Nix derivation and source, not only PATH niri --version. A newer installed Niri may have identical backend and Smithay dependencies.
+- Niri VBlankThrottle can log early-event warnings only once per output instance (printed_warning). Sparse later warnings do not establish that the timing anomaly stopped.
 ## Verification
 1. Every claimed shipped fix has a named driver version or merged change with matching technical scope.
 2. Installed-stack claims use the running commit's source and dependency pin, not an unrelated local checkout.

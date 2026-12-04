@@ -3,8 +3,8 @@ description: |
   Web content fetcher. Fetches URLs using web_fetch tool, searches using web_search tool.
   Returns raw content. No summarizer, no user approval.
   Parent handles search; this agent handles raw content retrieval.
-tools: ext:rpiv-web-tools/web_fetch, ext:rpiv-web-tools/web_search
-extensions: rpiv-web-tools
+tools: ext:rpiv-web-tools/web_fetch, ext:rpiv-web-tools/web_search, ext:builtin:codemode
+extensions: [rpiv-web-tools, builtin:codemode]
 skills: false
 model: litellm/low
 thinking: low

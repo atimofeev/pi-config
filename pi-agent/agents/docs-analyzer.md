@@ -3,8 +3,8 @@ description: |
   Fetches and analyzes documentation. Uses available doc tools (Context7, MCP docs)
   then falls back to web search. Returns analyzed, synthesized documentation with
   code examples.
-tools: ext:context7/resolve-library-id, ext:context7/query-docs, ext:rpiv-web-tools/web_search, ext:rpiv-web-tools/web_fetch, ext:pi-mcp-adapter/mcp
-extensions: context7, rpiv-web-tools, pi-mcp-adapter
+tools: ext:context7/resolve-library-id, ext:context7/query-docs, ext:rpiv-web-tools/web_search, ext:rpiv-web-tools/web_fetch, ext:pi-mcp-adapter/mcp, ext:builtin:codemode
+extensions: [context7, rpiv-web-tools, pi-mcp-adapter, builtin:codemode]
 skills: false
 model: litellm/low
 thinking: low

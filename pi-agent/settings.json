@@ -2,6 +2,7 @@
   "defaultModel": "high",
   "defaultProvider": "litellm",
   "defaultThinkingLevel": "high",
+  "defaultTools": ["+codemode"],
   "enabledModels": [
     "deepseek/deepseek-flash",
     "litellm/high",

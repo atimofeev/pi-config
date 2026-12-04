@@ -8,7 +8,7 @@ extensions: false
 skills: false
 model: litellm/low
 thinking: minimal
-max_turns: 9
+max_turns: 16
 prompt_mode: replace
 ---
 

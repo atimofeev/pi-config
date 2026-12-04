@@ -1,6 +1,6 @@
 {
   "defaultMaxTurns": 15,
-  "graceTurns": 2,
+  "graceTurns": 5,
   "rememberAgents": true,
   "outputTranscript": true,
   "fallbackSubagent": "none",

@@ -2,7 +2,9 @@
   "defaultModel": "high",
   "defaultProvider": "litellm",
   "defaultThinkingLevel": "high",
-  "defaultTools": ["+codemode"],
+  "defaultTools": [
+    "+codemode"
+  ],
   "enabledModels": [
     "deepseek/deepseek-flash",
     "litellm/high",
@@ -12,11 +14,12 @@
     "amazon-bedrock/global.anthropic.claude-fable-5-2",
     "amazon-bedrock/global.anthropic.claude-opus-5-5",
     "amazon-bedrock/global.anthropic.claude-sonnet-5-5",
-    "amazon-bedrock/global.anthropic.claude-haiku-5-5"
+    "amazon-bedrock/global.anthropic.claude-haiku-5-5",
+    "amazon-bedrock/global.amazon.ergo-1.0"
   ],
   "hideThinkingBlock": true,
   "quietStartup": "header",
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.8.0",
   "packages": [
     "npm:@ifi/oh-pi-themes",
     "npm:pi-lmstudio",
@@ -60,6 +63,6 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3",
     "{\"source\":\"npm:@howaboua/pi-codex-conversion\",\"scope\":\"user\"}": "5.1.3",
-    "{\"source\":\"npm:@narumitw/pi-caffeinate\",\"scope\":\"user\"}": "0.49.20"
+    "{\"source\":\"npm:@narumitw/pi-caffeinate\",\"scope\":\"user\"}": "0.49.21"
   }
 }

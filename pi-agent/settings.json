@@ -54,6 +54,7 @@
     }
   },
   "autocompleteMaxVisible": 10,
+  "tuiMode": "regular",
   "fullscreenWheelScrollLines": 5,
   "terminal": {
     "hyperlinks": true,

@@ -19,7 +19,7 @@
   ],
   "hideThinkingBlock": true,
   "quietStartup": "header",
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.9.1",
   "packages": [
     "npm:@ifi/oh-pi-themes",
     "npm:pi-lmstudio",

@@ -6,6 +6,7 @@
     "+codemode"
   ],
   "enabledModels": [
+    "openai-codex/gpt-6.3-astra",
     "deepseek/deepseek-flash",
     "litellm/high",
     "litellm/medium",
